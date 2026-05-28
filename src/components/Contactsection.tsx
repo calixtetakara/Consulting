@@ -31,7 +31,7 @@ const IconCheck = () => (
     <polyline points="20 6 9 17 4 12" />
   </svg>
 );
-const IconFb = () => (
+ {/* const IconFb = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" style={{ width: 15, height: 15 }}>
     <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
   </svg>
@@ -54,7 +54,7 @@ const IconIg = () => (
     <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
     <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
   </svg>
-);
+);*/}
 
 interface FormState {
   name: string;
@@ -128,12 +128,12 @@ function ContactSection() {
   };
   const ic = (f: keyof FormState) => `csp-input${errors[f] ? " csp-err" : ""}`;
 
-  const socials = [
+  {/* const socials = [
     { icon: <IconFb />, href: "#", label: "Facebook" },
     { icon: <IconTw />, href: "#", label: "Twitter" },
     { icon: <IconLi />, href: "#", label: "LinkedIn" },
     { icon: <IconIg />, href: "#", label: "Instagram" },
-  ];
+  ];*/}
 
   const contacts = [
     {
@@ -209,14 +209,14 @@ function ContactSection() {
               ))}
             </ul>
             <hr className="csp-hr" />
-            <p className="csp-slabel">Suivez-nous</p>
+            {/*<p className="csp-slabel">Suivez-nous</p>
             <div className="csp-socials">
               {socials.map(({ icon, href, label }) => (
                 <a key={label} href={href} aria-label={label} className="csp-sbtn">
                   {icon}
                 </a>
               ))}
-            </div>
+            </div>*/}
             <div className="csp-blob" />
           </div>
 

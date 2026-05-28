@@ -3,9 +3,6 @@ import { Link } from "react-router-dom";
 
 const images = [
   "/Collecte.jfif",
-  "/Collecte2.jfif",
-  "/Collecte3.jfif",
-  "/Collecte4.jfif",
 ];
 
 const activites = [

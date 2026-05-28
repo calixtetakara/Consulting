@@ -5,41 +5,33 @@ type LoaderProps = {
 };
 
 export default function Loader({ loading }: LoaderProps) {
-  const [progress, setProgress] = useState(0);
+  const [visible, setVisible] = useState(true);
 
   useEffect(() => {
     if (!loading) {
-      setProgress(100); // si le site est déjà chargé
-      return;
+      const timer = setTimeout(() => setVisible(false), 300);
+      return () => clearTimeout(timer);
     }
-
-    setProgress(0); // reset au démarrage
-
-    const interval = setInterval(() => {
-      setProgress((prev) => {
-        if (prev >= 100) {
-          clearInterval(interval); // stoppe l'intervalle à 100%
-          return 100;
-        }
-        return prev + 2; // incrémente de 2% toutes les 20ms → ~1s pour remplir
-      });
-    }, 20);
-
-    return () => clearInterval(interval);
+    setVisible(true);
   }, [loading]);
 
-  // cacher loader quand terminé
-  if (!loading && progress >= 100) return null;
+  if (!visible) return null;
 
   return (
-    <div className="fixed inset-0 flex flex-col justify-center items-center bg-white z-50">
-      <div className="w-50 max-w-full h-2 bg-gray-200 rounded overflow-hidden">
-        <div
-          className="h-2 bg-[#335299] transition-all duration-50 ease-linear"
-          style={{ width: `${progress}%` }}
-        />
+    <div className="fixed inset-0 flex flex-col justify-center items-center bg-white/90 backdrop-blur-sm z-50 transition-opacity duration-300">
+      {/* Cercle tournant avec gradient */}
+      <div className="relative w-16 h-16">
+        <div className="absolute inset-0 rounded-full border-4 border-gray-200" />
+        <div className="absolute inset-0 rounded-full border-4 border-t-[#335299] border-r-[#335299] border-b-transparent border-l-transparent animate-spin" />
       </div>
-      <p className="mt-4 text-[#335299] font-medium">Chargement...</p>
+      <p className="mt-6 text-[#335299] font-medium tracking-wide animate-pulse">
+        Chargement
+        <span className="inline-flex ml-1">
+          <span className="animate-bounce delay-0">.</span>
+          <span className="animate-bounce delay-100">.</span>
+          <span className="animate-bounce delay-200">.</span>
+        </span>
+      </p>
     </div>
   );
 }

@@ -3,10 +3,10 @@ import { Link } from "react-router-dom";
 
 // ── Remplace par tes vrais fichiers
 const gallery = [
-  { src: "/carte.jpeg", caption: "Carte thématique — occupation des sols" },
-  { src: "/coeur.jpeg", caption: "Schéma cartographique scolaire" },
-  { src: "/AcImages/im3.jpg", caption: "Carte administrative — gouvernance locale" },
-  { src: "/AcImages/im1.jpg", caption: "Analyse spatiale — ressources naturelles" },
+  { src: "/carte.jpeg", caption: "Le planisphère" },
+  { src: "/coeur.jpeg", caption: "Schéma du Coeur humain" },
+  { src: "/filtreWater.jpeg", caption: "Schéma de filtre à eau" },
+  { src: "/climent.jpeg", caption: "Carte climatique du Togo" },
 ];
 
 const competences = [
@@ -275,7 +275,7 @@ const SIGDetail: React.FC = () => {
             <div className="flex items-center gap-3 mb-2">
               <span className="w-8 h-[2px] bg-yellow-400" />
               <h2 className="text-xs font-black uppercase tracking-[3px] text-yellow-500">
-                Aperçu des réalisations
+                Aperçu de quelques réalisations
               </h2>
             </div>
 

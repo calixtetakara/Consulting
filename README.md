@@ -1,69 +1,31 @@
-# React + TypeScript + Vite
+# 2SP Consulting
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Statistiques · SIG · Planification**
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Qui sommes-nous ?
 
-## Expanding the ESLint configuration
+2SP Consulting (Statistiques, SIG et Planification) est un cabinet d'études et de formation basé à Kara, au Togo.  
+Il accompagne ses clients dans la prise de décision grâce à des approches rigoureuses et des outils géomatiques et statistiques de pointe.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Nos domaines d'intervention
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- Cartographie et SIG (Systèmes d'Information Géographique) : analyse spatiale, production de cartes, gestion de bases de données géographiques
+- Statistiques et Économie : traitement de données, enquêtes, modélisation statistique et économique
+- Planification et développement de projets : suivi-évaluation, planification stratégique, gestion de projets
+- Formations professionnelles : bureautique, outils informatiques, logiciels SIG (ArcGIS, QGIS)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Contact
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Pour toute demande spécifique ou besoin d'accompagnement :
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Téléphone : +228 91 26 72 30 
+
+---
+
+2SP Consulting – Votre partenaire pour des décisions éclairées par la donnée et l'espace.

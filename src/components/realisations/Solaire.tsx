@@ -3,12 +3,8 @@ import { Link } from "react-router-dom";
 
 // ── Remplace les noms de fichiers et descriptions par les tiens
 const gallery = [
-  { src: "/InstallationP.Solaire.jpeg", caption: "Installation de panneaux solaires à Lomé" },
-  { src: "/InstPan.jfif",              caption: "Maintenance de panneaux solaires à Kara" },
-  { src: "/DepanL.jfif",              caption: "Mise en service d'un système photovoltaïque" },
-  { src: "/installPan.jfif",              caption: "Installation sur toiture résidentielle" },
-  { src: "/instPann.jfif",              caption: "Équipe technique en intervention" },
-  { src: "/solar8.jpeg",              caption: "Système solaire autonome installé" },
+  { src: "/InstallationP.Solaire.jpeg", caption: "Installation de panneaux solaires" },
+  { src: "/solar8.jpeg",              caption: "Notre équipe " },
 ];
 
 const activites = [

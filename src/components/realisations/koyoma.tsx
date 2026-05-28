@@ -4,12 +4,10 @@ import { Link } from "react-router-dom";
 const images = [
   "/Koyoma4.jpeg",
   "/Koyoma1.jpeg",
-  "/CarteForet.jfif",
   "/koyoma2.jpeg",
   "/Koyoma8.jpeg",
-  "/For.jfif",
   "/terrain2.jpeg",
-  "/imo.jpeg",
+  
 ];
 
 const activites = [
