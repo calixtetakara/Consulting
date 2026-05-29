@@ -6,6 +6,8 @@ const images = [
   "/stage.jpeg",
   "/etud.jpeg",
   "/etud2.jpeg",
+  "/stago.jpeg",
+  "/stageP.jpeg"
 ];
 
 const activites = [
